@@ -1,0 +1,7 @@
+streamlit
+ultralytics
+pillow
+numpy
+streamlit-webrtc
+av
+streamlit-autorefresh
